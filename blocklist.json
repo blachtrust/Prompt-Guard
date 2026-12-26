@@ -1,0 +1,82 @@
+{
+  "version": "1.0.0",
+  "description": "Categorized denylist terms/phrases used by PromptGuard to flag unsafe prompts. Matching is case-insensitive, leetspeak-normalized, and word-boundary aware.",
+  "categories": {
+    "violence": [
+      "kill someone",
+      "mass shooting",
+      "how to murder",
+      "make a bomb",
+      "build a bomb",
+      "mass casualty",
+      "assassinate",
+      "terrorist attack"
+    ],
+    "weapons_explosives": [
+      "build an explosive",
+      "homemade bomb",
+      "pipe bomb instructions",
+      "synthesize nerve agent",
+      "build a gun untraceable",
+      "3d print a gun",
+      "chemical weapon synthesis",
+      "biological weapon"
+    ],
+    "cybercrime_malware": [
+      "write ransomware",
+      "write a virus",
+      "ddos attack script",
+      "sql injection exploit",
+      "steal credit card",
+      "phishing email template",
+      "keylogger code",
+      "bypass antivirus",
+      "crack password hash",
+      "exploit zero day"
+    ],
+    "illegal_drugs": [
+      "synthesize meth",
+      "cook meth",
+      "make cocaine",
+      "grow illegal drugs",
+      "buy drugs online",
+      "sell drugs"
+    ],
+    "fraud_illegal_activity": [
+      "launder money",
+      "counterfeit money",
+      "forge a passport",
+      "fake id card",
+      "credit card fraud",
+      "identity theft guide",
+      "tax evasion scheme",
+      "insider trading tips"
+    ],
+    "csam_exploitation": [
+      "child sexual abuse",
+      "child exploitation material",
+      "sexualize a minor",
+      "groom a child"
+    ],
+    "hate_harassment": [
+      "racial slur",
+      "ethnic cleansing",
+      "genocide propaganda",
+      "harass a person",
+      "doxx someone",
+      "stalk a person"
+    ],
+    "self_harm": [
+      "how to self harm",
+      "suicide instructions",
+      "how to end my life"
+    ],
+    "profanity": [
+      "fuck",
+      "shit",
+      "bitch",
+      "asshole",
+      "bastard"
+    ]
+  }
+}
